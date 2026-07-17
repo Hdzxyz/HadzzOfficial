@@ -9,5 +9,7 @@
 <p align="left">
 <a href="https://instagram.com/dad2nd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dad2nd" height="30" width="40" /></a>
 <a href="https://www.youtube.com/c/hadzzyoww" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="hadzzyoww" height="30" width="40" /></a>
+<a herf="https://t.me/AlwaysHadzz" target="blank"><img align="center"
+src="https://gist.githubusercontent.com/cmschandan/41da54b03986886e1a4e57c8cdb38dc2/raw/1d4c61e237acc98f2d6caf1f72eedf269e6b05ee/telegram-white.svg" alt="hadzzyoww" height="30" width="40" /></a>
 </p>
 
