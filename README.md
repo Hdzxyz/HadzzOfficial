@@ -5,11 +5,22 @@
 
 - 🔭 I’m currently working on [alwayshadzxyz](https://alwayshadzxyz.my.id)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/dad2nd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dad2nd" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/hadzzyoww" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="hadzzyoww" height="30" width="40" /></a>
-<a herf="https://t.me/AlwaysHadzz" target="blank"><img align="center"
-src="https://gist.githubusercontent.com/cmschandan/41da54b03986886e1a4e57c8cdb38dc2/raw/1d4c61e237acc98f2d6caf1f72eedf269e6b05ee/telegram-white.svg" alt="hadzzyoww" height="30" width="40" /></a>
-</p>
+<h1 align="center"><code>Author</code></h1>
+<p align="center"> <img src="https://github.com/DaemonTechX/email_security/blob/main/Image/Red%20Black%20Modern%20Technology%20Presentation_20251009_054924_0000.png" width="400"><br><br>
+    <a href="https://whatsapp.com/channel/0029Vb8fnt77oQhbIfbjnk3b">
+      <img src="https://img.shields.io/badge/-WHATSAPP-black?logo=whatsapp&style=for-the-badge">
+    </a>
+    &nbsp;
+    <a href="https://tiktok.com/@hsdzzyoww">
+      <img src="https://img.shields.io/badge/-TIKTOK-black?logo=tiktok&style=for-the-badge">
+    </a>
+    &nbsp;
+    <a href="https://www.youtube.com/@HadzzOfficial">
+      <img src="https://img.shields.io/badge/-YOUTUBE-black?logo=youtube&style=for-the-badge">
+    </a>
+    &nbsp;
+    <a href="https://github.com/HdzXyz">
+      <img src="https://img.shields.io/badge/-GITHUB-black?logo=github&style=for-the-badge">
+    </a>
 
+</p>
