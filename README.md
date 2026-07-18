@@ -1,5 +1,8 @@
-# 🚀 Hii!~ I'm **[Hadzz Official](https://github.com/hdzxyz/)** 👋👋
-<h3 align="center">I am a student from Indonesia who wants to learn coding</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=E91E63&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B!+I'm+Paiiss;Student+%26+Developer;Node.js+%E2%80%A2+Express+%E2%80%A2+NestJS;Next.js+%E2%80%A2+Vue+%E2%80%A2+Nuxt" alt="Typing SVG" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=Paiiss&label=Profile%20views&color=e91e63&style=for-the-badge" alt="Profile views" />
+</div>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hdzxyz&label=Profile%20views&color=0e75b6&style=flat" alt="hdzxyz" /> </p>
 
